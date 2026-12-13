@@ -11,7 +11,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, classification_report
 
 # Load dataset
-file_path = "https://github.com/agentbarua97-prog/Durgesh62/blob/main/student_data.csv"  # correct file path
+file_path = "/content/drive/MyDrive/Colab Notebooks/Document from Durgesh Barua"  # correct file path
 
 df = pd.read_csv(file_path)
 
