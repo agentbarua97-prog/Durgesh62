@@ -69,4 +69,4 @@ try:
     files.download("student_result_model.pkl")
     files.download("student_result_model.joblib")
 except Exception as e:
-    print("Download prompt popped up or files are ready in the file explorer.")
+print("Download prompt popped up or files are ready in the file explorer.")
